@@ -1,5 +1,5 @@
 
-const firebaseConfig = {
+export const firebaseConfig = {
   apiKey: "AIzaSyAgCLeCgBQAX7Y8uSZ_Qj2ZGsmbZnyHFzU",
   authDomain: "king-of-esport.firebaseapp.com",
   projectId: "king-of-esport",
@@ -9,4 +9,3 @@ const firebaseConfig = {
   measurementId: "G-2FFDG4WX5Y"
 };
 
-export { firebaseConfig };
