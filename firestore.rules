@@ -1,11 +1,11 @@
+
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     match /tournaments/leaderboard {
       allow read: if true;
-      // Thay chuoi ben duoi bang UID cua tai khoan Admin trong Firebase Authentication.
       allow create, update, delete: if request.auth != null
-        && request.auth.uid == "REPLACE_WITH_YOUR_ADMIN_UID";
+        && request.auth.uid == "Syv529oj1FT7dhGMcOQUyC7A38K2";
     }
   }
 }
