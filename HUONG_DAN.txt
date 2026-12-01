@@ -1,0 +1,33 @@
+KING OF ESPORT - HUONG DAN TRIEN KHAI
+
+1) GitHub:
+- Mo repository hainam841016-maker/king-of-esport.
+- Add file > Upload files.
+- Upload index.html va firebase-config.js vao thu muc goc (root).
+- Commit changes.
+- Settings > Pages: Deploy from a branch, main, /(root).
+
+2) Firebase config:
+- Firebase Console > project king-of-esport > Project settings > General.
+- Your apps > chon Web app > SDK setup/configuration > Config.
+- Mo firebase-config.js tren GitHub, thay cac gia tri YOUR_... bang config that, Commit changes.
+
+3) Tao tai khoan Admin:
+- Firebase Console > Authentication > Get started > Sign-in method.
+- Bat Email/Password.
+- Authentication > Users > Add user, tao email va mat khau.
+- Mo user vua tao, copy UID.
+
+4) Firestore:
+- Firebase Console > Firestore Database > Create database.
+- Tab Rules: dan noi dung file firestore.rules.
+- Thay REPLACE_WITH_YOUR_ADMIN_UID bang UID vua copy.
+- Publish.
+
+5) Kiem tra:
+- Mo link GitHub Pages; khach xem duoc.
+- Bam ADMIN va dang nhap tai khoan vua tao.
+- Them/sua/xoa doi, bam Luu thay doi.
+- Mo cua so an danh de kiem tra quyen xem.
+
+Luu y: Khong dua mat khau vao file HTML/JS. API key Firebase web nam trong frontend la binh thuong; Firestore Security Rules moi la lop bao ve quyen ghi.
